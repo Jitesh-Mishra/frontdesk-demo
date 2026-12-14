@@ -11,3 +11,5 @@ header p { color: var(--muted); }
 .consent { font-size: 1rem; background: #f2f6fa; border-radius: 6px; padding: .75rem 1rem; }
 footer { border-top: 1px solid var(--line); color: var(--muted); font-size: .95rem; padding-bottom: 6rem; }
 footer a { margin-right: 1rem; }
+.samples { border: 1px solid var(--line); border-radius: 8px; padding: 0 1.25rem; margin-top: 1.5rem; }
+.samples h2 { margin-top: 1rem; }
